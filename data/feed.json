@@ -4,7 +4,7 @@
    "id": "QIfh_CPLMyg",
    "title": "Asianet News Live | Malayalam Live News | Kerala News Updates| Breaking News| HD Live 24x7 Streaming",
    "channel": "asianetnews",
-   "thumb": "https://i.ytimg.com/vi/QIfh_CPLMyg/hqdefault.jpg?v=6b2730c6",
+   "thumb": "https://i.ytimg.com/vi/QIfh_CPLMyg/hqdefault.jpg?v=6b275e91",
    "duration": 0,
    "name": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
    "logo": "https://yt3.ggpht.com/8eItmjbOfJwot8wd0-19KgtvF2ztf4np2qIVfJ1kMPv1ADi6wx9giU62B1j6xO0Ug2Idrqbncg=s88-c-k-c0x00ffffff-no-rj",
@@ -15,7 +15,7 @@
    "id": "tgBTspqA5nY",
    "title": "Manorama News LIVE | Malayalam News LIVE | മനോരമ ന്യൂസ് ലൈവ് | മലയാളം ന്യൂസ് | Breaking News",
    "channel": "Manorama News",
-   "thumb": "https://i.ytimg.com/vi/tgBTspqA5nY/hqdefault.jpg?v=6b272fb2",
+   "thumb": "https://i.ytimg.com/vi/tgBTspqA5nY/hqdefault.jpg?v=6b27532e",
    "duration": 0,
    "name": "മനോരമ ന്യൂസ്",
    "logo": "https://yt3.ggpht.com/ZYxJvUMw4-3IZvUc7JP9IsZjOUbHQv5zJ9Tg4qZqSQF5ly2l28J8xekqgHFL7TtrUe1Rkh1Wsg=s88-c-k-c0x00ffffff-no-rj",
@@ -70,7 +70,7 @@
    "id": "yiiqRHY1Bl8",
    "title": "Kairali News Live | കൈരളി ന്യൂസ് ലൈവ് | Malayalam News Live | Kerala News LIVE Updates",
    "channel": "Kairali News",
-   "thumb": "https://i.ytimg.com/vi/yiiqRHY1Bl8/hqdefault.jpg?v=6b20a788",
+   "thumb": "https://i.ytimg.com/vi/yiiqRHY1Bl8/hqdefault.jpg?v=6b277060",
    "duration": 0,
    "name": "കൈരളി ന്യൂസ്",
    "logo": "https://yt3.ggpht.com/oYCJSNCRQMinymACQmOVjkQwTvjTXWWAJBwc-M1e00-B2DNgNyZFSrNhd0Lu6oaAKK_V5ZFqwl4=s88-c-k-c0x00ffffff-no-rj",
@@ -78,10 +78,10 @@
    "live": true
   },
   {
-   "id": "7Y-MMzEcjeA",
-   "title": "News18 Kerala 24x7LIVE | അറബുകളെ തിരിഞ്ഞ് പിടിച്ച് ആക്രമിച്ച് നെതന്യാഹു അനുയായികൾ | N18G",
+   "id": "f_KFGckfxic",
+   "title": "Pothuvedhi LIVE | ശബരിമലയിൽ കേന്ദ്രം ഇടപെടണം? | Sabarimala Rush | Mandalakkalam |  Nilakkal",
    "channel": "News18 Kerala",
-   "thumb": "https://i.ytimg.com/vi/7Y-MMzEcjeA/hqdefault.jpg?v=6b274cc9",
+   "thumb": "https://i.ytimg.com/vi/f_KFGckfxic/hqdefault.jpg?v=6b27a65b",
    "duration": 0,
    "name": "ന്യൂസ് 18 കേരളം",
    "logo": "https://yt3.ggpht.com/ytc/AIdro_noEGYn5NGuAElTdnJcp3vAZJYN5bM9ZDjFa7OfVxq2xw=s88-c-k-c0x00ffffff-no-rj",
@@ -89,18 +89,29 @@
    "live": true
   },
   {
-   "id": "T9Ol2JHqKlM",
-   "title": "JANAM TV LIVE | ജനം ടിവി ലൈവ് | LIVE MALAYALAM NEWS | BREAKING NEWS",
+   "id": "jTFf3lmMozw",
+   "title": "LIVE | NEWS @ 5PM | ഇന്നത്തെ പ്രധാന വാർത്തകൾ വിശദമായി | SPECIAL BULLETIN | 20-12-2026 | JANAM TV",
    "channel": "Janam TV",
-   "thumb": "https://i.ytimg.com/vi/T9Ol2JHqKlM/hqdefault.jpg?v=6b0bab39",
+   "thumb": "https://i.ytimg.com/vi/jTFf3lmMozw/hqdefault.jpg?v=6b27bb1d",
    "duration": 0,
    "name": "ജനം ടിവി",
    "logo": "https://yt3.ggpht.com/ytc/AIdro_nCmUp4mMxnlpluV1MH4km_K8rR8fHG6En1jdFfpBImmBI=s88-c-k-c0x00ffffff-no-rj",
    "channelId": "UCNVkxRPqsBNejO6B9thG9Xw",
    "live": true
+  },
+  {
+   "id": "3hJ_vMork8I",
+   "title": "Jaihind News Live | Malayalam News Live | Kerala News Live | Breaking News Live | ജയ്‌ഹിന്ദ്‌ ന്യൂസ്",
+   "channel": "Jaihind News",
+   "thumb": "https://i.ytimg.com/vi/3hJ_vMork8I/hqdefault.jpg?v=6b27b64c",
+   "duration": 0,
+   "name": "ജയ്ഹിന്ദ് ന്യൂസ്",
+   "logo": "https://yt3.ggpht.com/xjrt1EqY-Kvajn_-3rA_vOArGzkUgXQ-qpwqvr4HGI3Wir6iwygBH0X08LHWbGEvsfSyglBg1A=s88-c-k-c0x00ffffff-no-rj",
+   "channelId": "UCDM528eqIJElfflkvfT-MuQ",
+   "live": true
   }
  ],
- "newsUpdatedAt": "2026-12-20T03:40:21.589Z",
+ "newsUpdatedAt": "2026-12-20T11:38:39.385Z",
  "actors": [
   {
    "key": "mohanlal",
@@ -5609,7 +5620,7 @@
  ],
  "moviesDate": "2026-12-20",
  "newsSearchedAt": {
-  "UCY18ujuIEIqOBywA0RfbINQ": "2026-12-19T16:30:49.854Z",
+  "UCY18ujuIEIqOBywA0RfbINQ": "2026-12-20T11:38:39.299Z",
   "UCDM528eqIJElfflkvfT-MuQ": "2026-12-19T16:30:50.032Z",
   "UC-mMi78WJST4N5o8_i1FoXw": "2026-12-12T02:09:09.172Z",
   "UCf8w5m0YsRa8MHQ5bwSGmbw": "2026-12-14T00:31:37.245Z",
